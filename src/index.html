@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ru" class="overflow-x-clip">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <title>STUDIO IRKUTSK | Luxury Manicure Studio</title>
+  <link rel="stylesheet" href="/css/input.css">
+</head>
+<body class="antialiased bg-background text-on-surface overflow-x-clip">
+
+<!-- ==================== НАВИГАЦИОННОЕ МЕНЮ ==================== -->
+<header class="sticky top-0 w-full z-50 bg-[#FAF9F6] border-b border-[#A67C7C]/20">
+  <div class="max-w-[1200px] mx-auto h-[70px] md:h-[80px] lg:h-[96px] flex items-center justify-between px-4 md:px-6 lg:px-8">
+    
+    <!-- Brand Logo & Name -->
+    <a href="#hero" class="flex items-center gap-2 md:gap-3 lg:gap-4 anim-nav-logo no-underline flex-shrink-0">
+      <div class="w-8 h-8 md:w-9 md:h-9 lg:w-10 lg:h-10 flex items-center justify-center text-[#A67C7C]">
+        <svg class="w-6 h-6 md:w-7 md:h-7 lg:w-8 lg:h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path d="M12 2C12 2 15 6 15 9C15 11 14 13 12 13C10 13 9 11 9 9C9 6 12 2 12 2Z"></path>
+          <path d="M5 18C5 15.2386 7.23858 13 10 13H14C16.7614 13 19 15.2386 19 18V22H5V18Z"></path>
+          <path d="M12 13V17"></path>
+        </svg>
+      </div>
+      <span class="font-serif tracking-widest text-[#1F1F1F] uppercase whitespace-nowrap text-[12px] md:text-[14px] lg:text-2xl">
+        STUDIO IRKUTSK
+      </span>
+    </a>
+
+    <!-- Contact Info (Desktop) -->
+    <div class="flex items-center gap-2 md:gap-5 lg:gap-12 anim-nav-info">
+      <div class="flex flex-col items-end">
+        <span class="font-label text-[10px] md:text-[13px] lg:text-[14px] font-medium text-[#1F1F1F]">Иркутск, ул. Ленина, 14</span>
+        <span class="font-label text-[10px] md:text-[13px] lg:text-[14px] font-medium text-[#1F1F1F] tracking-wider">+7 (3952) 52-37-45</span>
+      </div>
+      <a href="#appointment" class="inline-flex items-center justify-center w-auto px-1.5 md:px-0 md:w-[160px] lg:w-[180px] h-[32px] md:h-[44px] lg:h-[48px] border border-[#A67C7C] text-[#A67C7C] font-button text-[10px] md:text-[13px] lg:text-[14px] font-medium rounded-lg hover:bg-[#A67C7C] hover:text-white transition-all duration-300 anim-nav-cta whitespace-nowrap no-underline">
+        Записаться на прием
+      </a>
+    </div>
+
+  </div>
+</header>
+
+  <main>
+    
+    <!-- ==================== СЕКЦИЯ 1: HERO ==================== -->
+    <section id="hero" class="relative min-h-screen flex items-center py-[60px] md:py-[80px] lg:py-0">
+      <div class="max-w-[1200px] mx-auto px-4 md:pl-5 md:pr-1 lg:px-8 w-full">
+        <div class="hero-grid items-center">
+          
+          <!-- Left Column: Content -->
+          <div class="flex flex-col justify-center space-y-6 md:space-y-8 lg:col-span-7 lg:space-y-stack-md">
+            <h1 class="font-h1 text-[28px] md:text-[36px] lg:text-[40px] xl:text-h1 text-[#1F1F1F] max-w-[640px] anim-hero-title leading-tight">
+              Маникюр без зацепок и кривых линий: гарантируем идеальные блики на 4 недели или переделаем бесплатно.
+            </h1>
+            <p class="font-body-lg text-[16px] md:text-[16px] lg:text-[17px] xl:text-body-lg text-[#4A4A4A] max-w-[540px] anim-hero-subtitle">
+              Работаем по медицинским стандартам стерильности. Маникюр, который не нужно прятать даже при макросъемке.
+            </p>
+
+            <!-- Capture Form -->
+            <div class="bg-white/40 backdrop-blur-sm p-6 md:p-8 rounded-lg border border-[#A67C7C]/10 max-w-[520px] anim-hero-form">
+              <p class="font-label text-[14px] md:text-body-md text-[#1F1F1F] mb-6 md:mb-8">
+                Оставьте контакты, чтобы зафиксировать цену «все включено» и выбрать время.
+              </p>
+              <form action="https://formspree.io/f/mrenqgjq" method="POST" class="space-y-5 md:space-y-6 ajax-form">
+                
+                <div style="position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden;">
+                  <input type="text" name="website" tabindex="-1" autocomplete="off" value="">
+                  <input type="text" name="url" tabindex="-1" autocomplete="off" value="">
+                </div>
+                <input type="hidden" name="form_time" value="">
+                <input type="hidden" name="form_type" value="hero">
+
+                <div class="relative">
+                  <input name="name" required class="w-full h-[48px] md:h-[54px] bg-white border-0 border-b border-[#A67C7C] focus:ring-0 focus:border-b-2 transition-all font-body-md px-0 text-[16px]" placeholder="Ваше имя" type="text">
+                </div>
+                <div class="relative">
+                  <input name="phone" required class="w-full h-[48px] md:h-[54px] bg-white border-0 border-b border-[#A67C7C] focus:ring-0 focus:border-b-2 transition-all font-body-md px-0 text-[16px]" placeholder="+7 (___) ___-__-__" type="tel">
+                </div>
+                <button class="w-full md:w-[280px] h-[50px] md:h-[56px] bg-[#A67C7C] text-white font-button text-[14px] md:text-[16px] font-medium rounded-lg hover:opacity-90 active:scale-95 transition-all mt-2" type="submit">
+                  Забронировать время
+                </button>
+              </form>
+            </div>
+          </div>
+
+           <!-- Right Column: Image -->
+           <div class="flex lg:col-span-5 relative items-center justify-center mt-4 lg:mt-0 lg:mr-0 xl:mr-0">
+             <div class="relative z-10 rounded-lg overflow-hidden aspect-[4/5] shadow-2xl mx-auto w-full max-w-[220px] md:max-w-[440px] lg:max-w-none">
+               <img alt="Perfect high-end manicure" class="w-full h-full object-cover anim-hero-img" src="/img/hero.png">
+             </div>
+             <div class="absolute -bottom-8 -right-8 w-full h-full border border-[#A67C7C]/20 rounded-lg -z-0 anim-hero-frame hidden lg:block"></div>
+             <div class="absolute -top-6 -left-6 text-[#A67C7C]/10 select-none hidden lg:block">
+               <span class="material-symbols-outlined text-[80px] lg:text-[120px] hero-icon-auto-awesome anim-hero-icon">auto_awesome</span>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ==================== СЕКЦИЯ 2: СТЕРИЛИЗАЦИЯ ==================== -->
+<section class="relative w-full overflow-hidden px-4 md:px-6 lg:px-8 py-12 md:py-16 lg:py-20 bg-[#1F1F1F] text-white" data-purpose="sterilization-standards">
+  <div class="w-full max-w-[1200px] mx-auto">
+    
+    <div class="max-w-3xl lg:max-w-[480px] xl:max-w-[640px] mb-8 md:mb-12 lg:mb-16">
+      <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] leading-tight break-words anim-sec2-title">
+        Ваше здоровье под защитой 3-этапной стерилизации по ГОСТу.
+      </h2>
+    </div>
+
+    <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-6 md:gap-8 items-center">
+      
+      <div class="w-full min-w-0 lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8" data-purpose="safety-metrics-grid">
+        <div class="flex flex-col gap-3">
+          <span class="accent-number text-[32px] md:text-[36px] lg:text-[40px] xl:text-[48px]">0%</span>
+          <div class="space-y-1.5">
+            <h3 class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-xl uppercase tracking-widest text-bone/90">риска инфекций</h3>
+            <p class="text-[12px] md:text-[14px] leading-relaxed text-white/70">Крафт-пакет вскрывается исключительно при вас.</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="accent-number text-[32px] md:text-[36px] lg:text-[40px] xl:text-[48px]">ГП-10</span>
+          <div class="space-y-1.5">
+            <h3 class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-xl uppercase tracking-widest text-bone/90">Медицинский сухожар</h3>
+            <p class="text-[12px] md:text-[14px] leading-relaxed text-white/70">Уничтожаем 99,9% бактерий и вирусов при **180°C**.</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="accent-number text-[32px] md:text-[36px] lg:text-[40px] xl:text-[48px]">98%</span>
+          <div class="space-y-1.5">
+            <h3 class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-xl uppercase tracking-widest text-bone/90">Чистый воздух</h3>
+            <p class="text-[12px] md:text-[14px] leading-relaxed text-white/70">Мощные вытяжки поглощают 98% опила — вы не дышите пылью.</p>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="accent-number text-[32px] md:text-[36px] lg:text-[40px] xl:text-[48px]">100%</span>
+          <div class="space-y-1.5">
+            <h3 class="text-[14px] md:text-[16px] lg:text-[18px] xl:text-xl uppercase tracking-widest text-bone/90">Одноразовые расходники</h3>
+            <p class="text-[12px] md:text-[14px] leading-relaxed text-white/70">Пилки, бафы и апельсиновые палочки утилизируются сразу.</p>
+          </div>
+        </div>
+      </div>
+
+       <div class="w-full min-w-0 lg:col-span-5 flex flex-col justify-center mt-6 lg:mt-0 md:max-w-[440px] md:mx-auto lg:max-w-none lg:mx-0 lg:-translate-y-[20%] lg:px-0 xl:pr-8 max-w-[220px] mx-auto" data-purpose="visual-demonstration">
+         <div class="relative w-full overflow-hidden rounded-sm shadow-2xl">
+           <img alt="Sterilization process" class="w-full h-auto object-cover image-mask sterilization-img anim-sec2-img" src="/img/sec2-sterilization.png">
+           <div class="absolute inset-0 border border-white/5 pointer-events-none"></div>
+         </div>
+        <div class="mt-4 md:mt-6 text-right">
+          <span class="font-heading italic text-roseCopper text-[12px] md:text-[14px] lg:text-lg tracking-widest uppercase anim-sec2-brand">Studio Irkutsk</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ==================== СЕКЦИЯ 3: ЦЕНЫ ==================== -->
+<section class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 py-[80px] md:py-[140px] lg:py-[220px]">
+    <div class="flex flex-col space-y-8 md:space-y-12">
+        <header class="max-w-3xl">
+            <h2 class="font-body-lg text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] text-[#1F1F1F] leading-tight break-words anim-sec3-title">
+                Цена, которая не изменится в конце процедуры.
+            </h2>
+        </header>
+        <div>
+            <div class="divider-thin"></div>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-gutter py-8 md:py-10 items-start">
+                <div class="md:col-span-8 flex flex-col space-y-2 md:space-y-stack-sm">
+                    <h3 class="font-h3 text-[18px] md:text-[20px] text-[#1F1F1F] tracking-wide anim-sec3-subtitle">Комплекс «Идеальные руки»</h3>
+                    <p class="font-body-md text-[14px] md:text-body-md text-on-surface-variant max-w-2xl anim-sec3-text">
+                        Что входит: Снятие предыдущего покрытия + аппаратный/комби маникюр + ремонт до 2-х ногтей + укрепление гелем/базой + авторское покрытие + финальный уход.
+                    </p>
+                </div>
+                <div class="md:col-span-4 md:text-right mt-4 md:mt-0 lg:mr-0 xl:mr-0">
+                    <span class="font-body-lg text-[18px] md:text-[20px] font-semibold text-[#1F1F1F] anim-sec3-price whitespace-nowrap">2 800 ₽</span>
+                </div>
+            </div>
+            <div class="divider-thin"></div>
+            <div class="mt-6 md:mt-8 max-w-2xl">
+                <div class="flex items-start space-x-3 text-tertiary">
+                    <span class="material-symbols-outlined text-[18px] mt-1">verified</span>
+                    <p class="font-body-md text-[14px] md:text-body-md italic opacity-80 anim-sec3-text">
+                        Гарантия: 0 ₽ доплат за бренд лака или снятие нашей работы. Вы знаете финальную сумму еще до того, как сели в кресло.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-gutter mt-8 md:mt-12 lg:mr-0 xl:mr-0">
+            <div class="max-w-[220px] mx-auto md:max-w-none aspect-[4/5] overflow-hidden rounded-lg grayscale hover:grayscale-0 transition-all duration-700">
+                <img alt="Studio detail" class="w-full h-full object-cover anim-sec3-gallery-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXh3yCKF7o-4Tff4orjTk-q5LqUKcUw4JAQC6ERyBEWrxw8ZyyTNpCKBKnoiBUUl4vVMDbjT3YTDFuMoQtTbjyxjdww5sN0IgKaeQ6gV1XufYydqYZlh2q-nQFbS5dUKvHq81dLrcK2GcnyrlfO539YwY-znebURDFIfebV7xbwcrWfCJt8AW9NLq_EGIy-w5JRbIUoHY0IvORszL1kWUUhQVoFC77SHeW0G3ZghpCYbRq5HU-uIgJUkoBa_KoZ8Qe5KcvwRiom3Sd">
+            </div>
+            <div class="max-w-[220px] mx-auto md:max-w-none aspect-[4/5] overflow-hidden rounded-lg grayscale hover:grayscale-0 transition-all duration-700">
+                <img alt="Nail art" class="w-full h-full object-cover anim-sec3-gallery-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjj64EB2ftMPwNvgsKU6YqLhWXYp8bcTmzEwp5OIWdFMK1Kz438aQ1iWeWbLHm-Z1Abvkp9ZW5abVeB8ZwYmo0fT-nFBwToPJWSuwdPMmvRquJ8F0SGGIiqJQileOtdmuVuQdkwoMy7DPW7IDKtfSmP5FUFFZvoW76Zw5ogibI1T7tB-AHFTgbkzknnIV8byKIRHMgoRjTNowjoI0BYWdrpM0ceyIVBbgneCEIab56x9AyvhtDaS1OhfM1mYOC2tmsuUsyfJkchAcT">
+            </div>
+            <div class="max-w-[220px] mx-auto md:max-w-none aspect-[4/5] overflow-hidden rounded-lg grayscale hover:grayscale-0 transition-all duration-700">
+                <img alt="Luxury studio" class="w-full h-full object-cover anim-sec3-gallery-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNECRN3U__tG7pbfbyC-FvAmhpDgLPh-oEcxt7Z05XgF-nQVCqh61GQj_2yRrE8Yg9BNPHmXEh2CVX37yOudhj4iCx8Lj17LRnHTDAji2VaPSfciL5AZL-IAD-Ov5ZJqlXPiHffx0qzGo9SF7ow6vt8mFLJH98DLzZSykb6ObSV8cmz3RJXZZ-Vm7Vy-GXRpsLW0YuZ_vl7Sz3ssCz8Cdwv3VT-Y5do3iz5ayYHoF8ugjGxp4hMLZtgSQVP8GKiSnAzyQbEXNn5otq">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- ==================== СЕКЦИЯ 4: ЗАПИСЬ ==================== -->
+    <section id="booking" class="relative w-full overflow-hidden py-[80px] md:py-[140px] lg:py-[220px] bg-deep-espresso text-white" data-purpose="booking-section">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
+        
+        <div class="mb-12 md:mb-16 lg:mb-[80px] max-w-3xl">
+          <div class="w-12 h-[1px] bg-rose-copper mb-6 md:mb-8"></div>
+          <h2 class="font-body-lg text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] text-white anim-sec4-title leading-tight">
+            Железная запись: ваше время забронировано в системе и не «слетит»
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 lg:mr-0 xl:mr-0">
+
+          <div class="flex flex-col border border-rose-copper/10 p-6 md:p-8 hover:border-rose-copper/30 transition-colors duration-500 bg-[#252525] anim-sec4-card">
+            <div class="mb-4 md:mb-6">
+              <span class="material-symbols-outlined text-3xl md:text-4xl">event_available</span>
+            </div>
+            <h3 class="font-h3 text-[20px] md:text-h3 text-rose-copper mb-3 md:mb-4">Подтверждение за 24 часа</h3>
+            <p class="font-body-md text-[14px] md:text-body-md text-[#D1D1D1]">Мы напомним о визите, чтобы вы ничего не забыли.</p>
+          </div>
+
+          <div class="flex flex-col border border-rose-copper/10 p-6 md:p-8 hover:border-rose-copper/30 transition-colors duration-500 bg-[#252525] anim-sec4-card">
+            <div class="mb-4 md:mb-6">
+              <span class="material-symbols-outlined text-3xl md:text-4xl">schedule</span>
+            </div>
+            <h3 class="font-h3 text-[20px] md:text-h3 text-rose-copper mb-3 md:mb-4">Ответ за 120 секунд</h3>
+            <p class="font-body-md text-[14px] md:text-body-md text-[#D1D1D1]">Мы не заставляем ждать. Менеджер на связи с 9:00 до 21:00.</p>
+          </div>
+
+          <div class="flex flex-col border border-rose-copper/10 p-6 md:p-8 hover:border-rose-copper/30 transition-colors duration-500 bg-[#252525] anim-sec4-card">
+            <div class="mb-4 md:mb-6">
+              <span class="material-symbols-outlined text-3xl md:text-4xl">person_pin</span>
+            </div>
+            <h3 class="font-h3 text-[20px] md:text-h3 text-rose-copper mb-3 md:mb-4">Ваш мастер — навсегда</h3>
+            <p class="font-body-md text-[14px] md:text-body-md text-[#D1D1D1]">Закрепляем за вами специалиста. Не придется заново объяснять форму.</p>
+          </div>
+        </div>
+
+        <div class="mt-12 md:mt-20 h-[200px] md:h-[300px] overflow-hidden rounded-sm relative lg:mr-0 xl:mr-0">
+          <img alt="Premium tools" class="w-full h-full object-cover grayscale opacity-40 mix-blend-luminosity anim-sec4-img" src="/img/sec4-booking.png">
+          <div class="absolute inset-0 bg-gradient-to-t from-deep-espresso via-transparent to-transparent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 5: ОТЗЫВЫ ==================== -->
+    <section class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 py-[80px] md:py-[140px] lg:py-[140px]">
+      <div class="flex flex-col md:flex-row justify-between items-baseline mb-12 md:mb-16 gap-8">
+        <div class="max-w-2xl">
+          <span class="font-label text-[10px] md:text-label text-muted-rose uppercase mb-3 md:mb-4 block tracking-[0.2em] anim-sec5-label">SANTAL STUDIO IRKUTSK BOUTIQUE SALON</span>
+          <h2 class="font-body-lg text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] text-deep-espresso leading-tight anim-sec5-title">4.9★ на основе реальных визитов</h2>
+          <p class="font-body-md text-[14px] md:text-[16px] text-[#4A4A4A] mt-4 md:mt-6 max-w-lg italic anim-sec5-quote">
+            «Мы верим, что роскошь заключается в деталях и безупречном сервисе, который вы заслуживаете.»
+          </p>
+        </div>
+        <div class="hidden md:block">
+          <div class="w-24 h-[1px] bg-muted-rose/30"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 md:gap-16 items-start">
+        
+        <div class="lg:col-span-7 space-y-8 md:space-y-12">
+          <div class="relative group anim-sec5-review">
+            <div class="flex gap-1 mb-4">
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+            </div>
+            <blockquote class="font-body-md text-[14px] md:text-[16px] text-[#4A4A4A] italic leading-relaxed mb-6 border-l-2 border-muted-rose/20 pl-6">
+              "Потрясающая атмосфера спокойствия. Мастер работает настолько деликатно, что я почти заснула. Результат превзошел ожидания — идеальная форма и чистота работы. Это лучший сервис в Иркутске."
+            </blockquote>
+            <cite class="not-italic font-label text-[12px] md:text-[14px] font-semibold text-deep-espresso tracking-wide">АННА КУЗНЕЦОВА</cite>
+          </div>
+
+          <div class="relative group anim-sec5-review">
+            <div class="flex gap-1 mb-4">
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+            </div>
+            <blockquote class="font-body-md text-[14px] md:text-[16px] text-[#4A4A4A] italic leading-relaxed mb-6 border-l-2 border-muted-rose/20 pl-6">
+              "Santal — это про любовь к себе. Каждая деталь, от аромата в студии до чашечки кофе, пропитана качеством. Маникюр держится идеально уже третью неделю."
+            </blockquote>
+            <cite class="not-italic font-label text-[12px] md:text-[14px] font-semibold text-deep-espresso tracking-wide">МАРИЯ СОКОЛОВА</cite>
+          </div>
+
+          <div class="relative group anim-sec5-review">
+            <div class="flex gap-1 mb-4">
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+              <span class="material-symbols-outlined text-muted-rose fill-icon">star</span>
+            </div>
+            <blockquote class="font-body-md text-[14px] md:text-[16px] text-[#4A4A4A] italic leading-relaxed mb-6 border-l-2 border-muted-rose/20 pl-6">
+              "Искала именно такой подход: эстетичный минимализм и высокий профессионализм. Здесь не просто делают ногти, здесь создают образ. Очень довольна палитрой нюдовых оттенков."
+            </blockquote>
+            <cite class="not-italic font-label text-[12px] md:text-[14px] font-semibold text-deep-espresso tracking-wide">ЕЛЕНА ВОЛКОВА</cite>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 relative lg:-translate-y-[20%] mt-8 lg:mt-0 max-w-[220px] mx-auto md:max-w-[440px] lg:max-w-none lg:mx-0 lg:px-0 xl:px-0">
+          <div class="aspect-[4/5] overflow-hidden rounded-lg">
+            <img alt="Luxury lifestyle" class="w-full h-full object-cover filter brightness-[0.98] contrast-[1.02] anim-sec5-img" src="/img/sec5-reviews.png"/>
+          </div>
+          <div class="absolute -bottom-8 -left-8 w-48 h-48 border border-muted-rose/10 -z-10 hidden md:block anim-sec5-frame"></div>
+          <div class="absolute -bottom-4 right-4 md:right-8 bg-warm-bone p-4 md:p-6 shadow-sm border border-muted-rose/5 max-w-[200px] anim-sec5-badge">
+            <p class="font-label text-[8px] md:text-[10px] uppercase tracking-widest text-muted-rose mb-1">Expertise</p>
+            <p class="font-h3 text-[16px] md:text-xl leading-none">Precision & Care</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 6: ЗАБОТА ==================== -->
+    <section class="relative pt-[80px] pb-[80px] md:pt-[120px] md:pb-[120px] lg:pt-[120px] lg:pb-[220px] px-4 md:px-6 lg:px-8 xl:px-12">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 md:gap-16 items-center">
+          
+          <div class="lg:col-span-5 flex flex-col space-y-8 md:space-y-10">
+            <header class="space-y-4 md:space-y-6">
+              <h2 class="font-body-lg text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] text-brand-espresso leading-tight anim-sec6-title">
+                Маникюр заканчивается не лампой, а восстановлением кожи.
+              </h2>
+              <p class="font-h3 text-[16px] md:text-[18px] text-brand-espresso/80 italic anim-sec6-subtitle">Ваш результат:</p>
+            </header>
+
+            <ul class="space-y-6 md:space-y-8">
+              <li class="flex items-start anim-sec6-item">
+                <span class="list-copper-bullet"></span>
+                <div>
+                  <span class="font-body-md font-semibold text-brand-espresso block">Здоровые ногти:</span>
+                  <span class="font-body-md text-brand-espresso/70 block mt-1 text-[14px] md:text-[16px]">Снимаем гель-лак так, что пластина остается гладкой.</span>
+                </div>
+              </li>
+              <li class="flex items-start anim-sec6-item">
+                <span class="list-copper-bullet"></span>
+                <div>
+                  <span class="font-body-md font-semibold text-brand-espresso block">Ухоженные руки:</span>
+                  <span class="font-body-md text-brand-espresso/70 block mt-1 text-[14px] md:text-[16px]">Легкий массаж с холодным парафином или маслом в подарок.</span>
+                </div>
+              </li>
+              <li class="flex items-start anim-sec6-item">
+                <span class="list-copper-bullet"></span>
+                <div>
+                  <span class="font-body-md font-semibold text-brand-espresso block">Комфорт:</span>
+                  <span class="font-body-md text-brand-espresso/70 block mt-1 text-[14px] md:text-[16px]">Ортопедические кресла — ваша спина не устанет за 1.5 часа.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="inline-block mt-4 anim-sec6-badge">
+              <div class="border border-brand-copper py-3 md:py-4 px-6 md:px-8 inline-flex items-center justify-center">
+                <p class="font-h3 text-[16px] md:text-[20px] italic text-brand-copper">Легкий массаж в подарок</p>
+              </div>
+            </div>
+          </div>
+
+            <div class="lg:col-span-7 mt-10 lg:mt-0 lg:mr-0 xl:mr-0 xl:pr-8 max-w-[220px] mx-auto md:max-w-[440px] md:mx-auto lg:max-w-none lg:mx-0">
+             <div class="relative group">
+               <div class="absolute -top-4 -left-4 w-24 h-24 border-t border-l border-brand-copper/30 anim-sec6-frame-top"></div>
+               <div class="overflow-hidden rounded-xl shadow-sm">
+                  <img alt="Studio Interior" class="w-full h-auto md:h-[500px] lg:h-[600px] object-cover aspect-[4/5] md:aspect-auto transition-transform duration-700 hover:scale-105 anim-sec6-img" src="/img/sec6-care.png"/>
+               </div>
+               <div class="absolute -bottom-4 -right-4 w-32 h-32 border-b border-r border-brand-copper/20 anim-sec6-frame-bottom"></div>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 7: FAQ ==================== -->
+    <section class="py-[80px] md:py-[140px] lg:py-[220px] bg-white overflow-hidden">
+      <div class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+          
+          <div class="w-full lg:w-3/5">
+            <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] leading-[1.2] font-[300] text-[#1F1F1F] mb-8 md:mb-12 anim-sec7-title font-body-lg">
+              Прозрачность в деталях: ответы на то, что вас беспокоит
+            </h2>
+
+            <div class="faq-item border-b border-[#E2E2E2] py-6 anim-sec7-faq">
+              <div class="faq-header flex justify-between items-center cursor-pointer">
+                <span class="text-[16px] md:text-[18px] font-[500] text-[#1F1F1F] font-['Montserrat']">Будет ли больно?</span>
+                <span class="faq-icon material-symbols-outlined text-[#A67C7C] text-[20px]">add</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-[14px] md:text-[16px] leading-[1.6] font-[300] text-[#4A4A4A] mt-3 font-['Montserrat']">
+                  Нет. Мы работаем в технике «умного» аппарата — без давления на матрикс и жжения.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item border-b border-[#E2E2E2] py-6 anim-sec7-faq">
+              <div class="faq-header flex justify-between items-center cursor-pointer">
+                <span class="text-[16px] md:text-[18px] font-[500] text-[#1F1F1F] font-['Montserrat']">Сколько держится покрытие?</span>
+                <span class="faq-icon material-symbols-outlined text-[#A67C7C] text-[20px]">add</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-[14px] md:text-[16px] leading-[1.6] font-[300] text-[#4A4A4A] mt-3 font-['Montserrat']">
+                  Стандарт — 3-4 недели. Если в течение 7 дней появится скол — переделаем за 0 ₽.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item border-b border-[#E2E2E2] py-6 anim-sec7-faq">
+              <div class="faq-header flex justify-between items-center cursor-pointer">
+                <span class="text-[16px] md:text-[18px] font-[500] text-[#1F1F1F] font-['Montserrat']">Вы используете качественные материалы?</span>
+                <span class="faq-icon material-symbols-outlined text-[#A67C7C] text-[20px]">add</span>
+              </div>
+              <div class="faq-content">
+                <p class="text-[14px] md:text-[16px] leading-[1.6] font-[300] text-[#4A4A4A] mt-3 font-['Montserrat']">
+                  Мы работаем только на гипоаллергенных составах (Германия/Россия), которые не истончают ноготь.
+                </p>
+              </div>
+            </div>
+          </div>
+
+           <div class="w-full lg:w-2/5 lg:-translate-y-[15%] lg:pr-0 xl:pr-0 max-w-[220px] mx-auto md:max-w-[440px] lg:max-w-none lg:mx-0">
+             <div class="relative">
+               <div class="absolute -inset-4 border border-[#A67C7C]/20 rounded-lg translate-x-2 translate-y-2 pointer-events-none anim-sec7-frame"></div>
+               <div class="aspect-[4/5] overflow-hidden rounded-lg bg-[#f0eee8]">
+                 <img src="/img/sec7-faq.png" alt="Studio" class="w-full h-full object-cover grayscale-[20%] contrast-[1.05] anim-sec7-img">
+               </div>
+               <div class="mt-6 md:mt-8 flex items-center gap-3 anim-sec7-caption">
+                 <div class="h-[1px] w-8 bg-[#A67C7C]"></div>
+                 <span class="text-[10px] md:text-[12px] uppercase tracking-widest text-[#1F1F1F]/60 font-['Montserrat']">AURA STUDIO AESTHETIC</span>
+               </div>
+             </div>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ 8: ФОРМА ЗАЯВКИ ==================== -->
+    <section id="appointment" class="min-h-screen flex flex-col justify-center items-center py-[80px] md:py-[120px] px-4 md:px-6 bg-gradient-to-b from-white to-[#FAF9F6]">
+      <div class="max-w-[1200px] w-full mx-auto text-center">
+        
+        <div class="mb-10 md:mb-12 max-w-3xl mx-auto">
+          <h2 class="text-[24px] md:text-[28px] lg:text-[30px] xl:text-[36px] text-on-surface mb-4 md:mb-6 anim-sec8-title font-body-lg leading-tight">
+            Не нашли подходящее время в онлайн-графике или остались вопросы?
+          </h2>
+          <p class="text-[14px] md:text-body-lg text-on-surface-variant leading-relaxed opacity-80 anim-sec8-subtitle font-body-lg">
+            Наш администратор перезвонит вам в течение 5 минут, проконсультирует по услугам и подберет удобное «окно».
+          </p>
+        </div>
+
+        <div class="w-full flex justify-center">
+          <form action="https://formspree.io/f/mrenqgjq" method="POST" class="w-full max-w-[450px] space-y-6 md:space-y-8 ajax-form">
+            <div style="position: absolute; left: -9999px; opacity: 0; height: 0; width: 0; overflow: hidden;">
+              <input type="text" name="website" tabindex="-1" autocomplete="off" value="">
+              <input type="text" name="url" tabindex="-1" autocomplete="off" value="">
+            </div>
+            <input type="hidden" name="form_time" value="">
+            <input type="hidden" name="form_type" value="callback">
+
+            <div class="relative group anim-sec8-field">
+              <label class="block text-[10px] md:text-label text-on-surface-variant text-left mb-2 uppercase tracking-wider font-label" for="name">Ваше имя</label>
+              <input required class="w-full bg-transparent border-0 border-b border-[#A67C7C]/40 py-2 md:py-3 px-0 focus:ring-0 focus:border-on-surface transition-all duration-300 font-body-md text-on-surface text-[16px]" id="name" name="name" placeholder="Введите имя" type="text"/>
+            </div>
+
+            <div class="relative group anim-sec8-field">
+              <label class="block text-[10px] md:text-label text-on-surface-variant text-left mb-2 uppercase tracking-wider font-label" for="phone">Номер телефона</label>
+              <input required class="w-full bg-transparent border-0 border-b border-[#A67C7C]/40 py-2 md:py-3 px-0 focus:ring-0 focus:border-on-surface transition-all duration-300 font-body-md text-on-surface text-[16px]" id="phone" name="phone" placeholder="+7 (___) ___-__-__" type="tel"/>
+            </div>
+
+            <button class="w-full bg-[#1F1F1F] text-white font-medium text-[14px] md:text-[16px] rounded-[4px] uppercase tracking-[0.1em] hover:bg-[#333333] transition-colors duration-500 shadow-sm active:scale-[0.98] anim-sec8-btn font-['Montserrat'] h-[50px] md:h-[60px]" type="submit">
+              Жду звонка
+            </button>
+            <p class="text-[10px] text-outline opacity-60 mt-4 anim-sec8-legal font-body-md">
+              Нажимая на кнопку, вы соглашаетесь с Политикой конфиденциальности
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ФУТЕР ==================== -->
+  <footer class="bg-[#FAF9F6] border-t border-[#A67C7C]/20">
+    <div class="max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8 py-12 md:py-16 lg:py-20 flex flex-col md:flex-row justify-between items-start gap-8 md:gap-12 font-['Noto_Serif'] font-light tracking-wide">
+      
+      <div class="space-y-4 md:space-y-6 max-w-sm">
+        <h2 class="text-[20px] md:text-2xl lg:text-3xl font-serif text-[#A67C7C] anim-footer-title">
+          <a href="#hero" class="text-inherit no-underline hover:opacity-80 transition-opacity duration-300">STUDIO IRKUTSK</a>
+        </h2>
+        <p class="text-[12px] md:text-sm font-sans text-stone-500 anim-footer-copy">© 2026 STUDIO IRKUTSK. Все права защищены.</p>
+      </div>
+
+      <div class="flex flex-col gap-3 md:gap-4 text-left">
+        <a href="./privacy.html" class="text-[12px] md:text-sm font-sans text-stone-500 hover:text-[#A67C7C] transition-colors duration-500 anim-footer-link whitespace-nowrap">Политика конфиденциальности</a>
+        <a href="./disclaimer.html" class="text-[12px] md:text-sm font-sans text-stone-500 hover:text-[#A67C7C] transition-colors duration-500 anim-footer-link whitespace-nowrap">Отказ от ответственности</a>
+        <a href="./consent.html" class="text-[12px] md:text-sm font-sans text-stone-500 hover:text-[#A67C7C] transition-colors duration-500 anim-footer-link whitespace-nowrap">Согласие на обработку данных</a>
+      </div>
+
+      <div class="flex flex-col gap-4 md:gap-6 items-start md:items-end text-left md:text-right lg:mr-0 xl:mr-0">
+        <div class="space-y-1 anim-footer-address">
+          <p class="text-[10px] uppercase tracking-widest text-[#A67C7C] mb-2">Наш адрес</p>
+          <p class="text-[12px] md:text-sm text-[#1F1F1F]/80">г. Иркутск, ул. Ленина, 1</p>
+        </div>
+         <div class="anim-footer-phone">
+           <p class="text-[10px] uppercase tracking-widest text-[#A67C7C] mb-2">Запись по телефону</p>
+           <a class="text-[16px] md:text-[18px] text-[#1F1F1F] hover:text-[#A67C7C] transition-colors duration-500 block font-h3" href="tel:+73952523745">+7 (3952) 52-37-45</a>
+         </div>
+      </div>
+    </div>
+  </footer>
+
+<script type="module" src="/js/main.js"></script>
+<script type="module" src="/js/animation.js"></script>
+</body>
+</html>
